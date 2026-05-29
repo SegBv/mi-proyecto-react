@@ -1,10 +1,14 @@
 import Titulo from './components/Titulo';
 import Parrafos from './components/Parrafos';
 import Imagen from './components/Imagen';
+import Contador from './components/Contador';
+import CambiadorImagen from './components/CambiadorImagen';
+import CambiadorFondo from './components/CambiadorFondo';
 
 export default function Home() {
   return (
-    <div style={{ backgroundColor: '#1e1e1e', minHeight: '100vh', padding: '50px' }}>
+    // Le quitamos el backgroundColor fijo de aquí para que el useEffect haga su trabajo
+    <div style={{ minHeight: '100vh', padding: '50px' }}>
 
       <Titulo
         texto="Mi Primera Práctica en React"
@@ -25,6 +29,10 @@ export default function Home() {
         tamano="200px"
         color="#61dafb"
       />
+
+      <Contador />
+      <CambiadorImagen />
+      <CambiadorFondo />
 
     </div>
   );
