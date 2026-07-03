@@ -4,6 +4,9 @@ import Imagen from './components/Imagen';
 import Contador from './components/Contador';
 import CambiadorImagen from './components/CambiadorImagen';
 import CambiadorFondo from './components/CambiadorFondo';
+import ToastComponent from './components/ToastComponent';
+import ModalComponent from './components/ModalComponent';
+import CarouselComponent from './components/CarouselComponent';
 
 export default function Home() {
   return (
@@ -33,6 +36,9 @@ export default function Home() {
       <Contador />
       <CambiadorImagen />
       <CambiadorFondo />
+      <ToastComponent />
+      <ModalComponent />
+      <CarouselComponent />
 
     </div>
   );
