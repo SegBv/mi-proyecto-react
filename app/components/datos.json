@@ -1,0 +1,22 @@
+[
+  { "id": 1, "producto": "Laptop ASUS ROG", "categoria": "Hardware", "icono": "fa fa-laptop", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTqos970lsdLHQTlmo71PPLHWbI-ogKG4BwZPPIVenooqpxCJ9V6O9L5D&s=10" },
+  { "id": 2, "producto": "Servidor Linux", "categoria": "Sistemas", "icono": "fa fa-server", "imagen": "https://diegocastro.com.co/wp-content/uploads/2024/12/ubuntu-server.webp" },
+  { "id": 3, "producto": "Monitor 4K 144Hz", "categoria": "Periféricos", "icono": "fa fa-desktop", "imagen": "https://m.media-amazon.com/images/I/91KCKmfgCoL._AC_UF894,1000_QL80_.jpg" },
+  { "id": 4, "producto": "Teclado Mecánico", "categoria": "Periféricos", "icono": "fa fa-keyboard-o", "imagen": "https://ddtech.mx/assets/uploads/d71a7c97f5c8de66d8b61e201e9a5142.png" },
+  { "id": 5, "producto": "Mouse Inalámbrico", "categoria": "Periféricos", "icono": "fa fa-mouse-pointer", "imagen": "https://assets.spartangeek.com/cc/mouse-gamer-naceb-horus/_AUTOxAUTO_crop_center-center_none/NACEBTECHNOLOGY-NA-0937-5.webp" },
+  { "id": 6, "producto": "Audífonos con Cancelación", "categoria": "Audio", "icono": "fa fa-headphones", "imagen": "https://selectsound.com.mx/cdn/shop/files/audifonos-inalambricos-bluetooth-cancelacion-de-ruido-select-sound-noisse-bth046-396494_1200x1200.jpg?v=1727431488" },
+  { "id": 7, "producto": "Disco Duro NVMe", "categoria": "Almacenamiento", "icono": "fa fa-hdd-o", "imagen": "https://i.blogs.es/b3bd22/samsungssd/450_1000.jpg" },
+  { "id": 8, "producto": "Router Wi-Fi 6", "categoria": "Redes", "icono": "fa fa-wifi", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvGyJhX0P0k3AIB9wl_HsACTq_dTMvknMf84CoFN172Xb09P9T1FUTvoc&s=10" },
+  { "id": 9, "producto": "Base de Datos MongoDB", "categoria": "Software", "icono": "fa fa-database", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7vMrm0h6MUyPzKrF9DRCo9em0suyVMXJlZsi5D5ZLunQ88f-mO-ZQdFg&s=10" },
+  { "id": 10, "producto": "Smartphone Android", "categoria": "Móvil", "icono": "fa fa-mobile", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf8ueM7ODT7mUOvK6_8Tc-T4xi9juchDAIdbm0MqaNT_nEMBsFVde18HM&s=10" },
+  { "id": 11, "producto": "Cámara Web HD", "categoria": "Video", "icono": "fa fa-video-camera", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb-rRgFzE8bCDikkigsPjeAnrmNPVf1PpqO_pEN_vac4dJEGLrF0mKAdbz&s=10" },
+  { "id": 12, "producto": "Microprocesador Ryzen 9", "categoria": "Hardware", "icono": "fa fa-microchip", "imagen": "https://m.media-amazon.com/images/I/61ISSSA+x+L.jpg" },
+  { "id": 13, "producto": "Tarjeta Gráfica RTX", "categoria": "Hardware", "icono": "fa fa-gamepad", "imagen": "https://www.nvidia.com/content/nvidiaGDC/la/es_LA/geforce/graphics-cards/_jcr_content/root/responsivegrid/nv_container_1965276325/nv_teaser_copy_1362348342.coreimg.100.850.jpeg/1735961992580/geforce-rtx-40-series-new.jpeg" },
+  { "id": 14, "producto": "Impresora Láser", "categoria": "Oficina", "icono": "fa fa-print", "imagen": "https://http2.mlstatic.com/D_NQ_NP_888001-MLU70102179463_062023-O.webp" },
+  { "id": 15, "producto": "Tablet de Diseño", "categoria": "Móvil", "icono": "fa fa-tablet", "imagen": "https://m.media-amazon.com/images/I/61Q29vUf5JL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 16, "producto": "Smartwatch Deportivo", "categoria": "Wearable", "icono": "fa fa-clock-o", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgoiZWDWUOAyhhbnPaJajHy12IBlVNQcPnqbUglVnda0lfLPHvNoxTNeU&s=10" },
+  { "id": 17, "producto": "Micrófono de Estudio", "categoria": "Audio", "icono": "fa fa-microphone", "imagen": "https://shuremx.vtexassets.com/arquivos/ids/157314-800-450?v=638984833195030000&width=800&height=450&aspect=true" },
+  { "id": 18, "producto": "Nube de Almacenamiento", "categoria": "Servicios", "icono": "fa fa-cloud", "imagen": "https://d28dhcwclph1gf.cloudfront.net/images/classonlive-blog/almacenamiento-en-la-nube.webp" },
+  { "id": 19, "producto": "Batería Portátil", "categoria": "Accesorios", "icono": "fa fa-battery-full", "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiIPz0B1tZ3k1SUhk2M_cm6AcYbfd5sZ3kpHf7aWv3krlQIrRivTu51rUk&s=10" },
+  { "id": 20, "producto": "Cable de Red Cat 8", "categoria": "Redes", "icono": "fa fa-exchange", "imagen": "https://m.media-amazon.com/images/I/619A3t8lAdL._AC_UF894,1000_QL80_.jpg" }
+]

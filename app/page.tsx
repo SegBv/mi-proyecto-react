@@ -1,3 +1,4 @@
+import TablaComponent from './components/TablaComponent';
 import Titulo from './components/Titulo';
 import Parrafos from './components/Parrafos';
 import Imagen from './components/Imagen';
@@ -39,6 +40,7 @@ export default function Home() {
       <ToastComponent />
       <ModalComponent />
       <CarouselComponent />
+      <TablaComponent/>
 
     </div>
   );
