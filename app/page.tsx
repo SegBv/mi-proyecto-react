@@ -1,3 +1,4 @@
+import FormularioRegistro from './components/FormularioRegistro';
 import TablaComponent from './components/TablaComponent';
 import Titulo from './components/Titulo';
 import Parrafos from './components/Parrafos';
@@ -41,6 +42,7 @@ export default function Home() {
       <ModalComponent />
       <CarouselComponent />
       <TablaComponent/>
+      <FormularioRegistro/>
 
     </div>
   );
